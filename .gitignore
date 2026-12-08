@@ -1,0 +1,10 @@
+# SQLite database (created on first run)
+tasks.db
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Personal Claude Code settings
+.claude/settings.local.json
